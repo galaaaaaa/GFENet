@@ -14,6 +14,7 @@ model = dict(
         kernel_size=3,
         scale=scale,
         norm_flag=2,  # 0: not norm; 1: z-score; 2: min-max norm; other number: assert error.
+        hr_block='DEB',
         norm_dict=dict(mean=282.51, std=14.68, min=242.72, max=321.21),  # 120m paras
     ),
     pixel_loss=dict(
